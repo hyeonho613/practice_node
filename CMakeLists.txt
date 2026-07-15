@@ -22,7 +22,7 @@ target_include_directories(pub_node
 install(TARGETS pub_node
   DESTINATION lib/${PROJECT_NAME})
 
-install(DIRECTORY config
+install(DIRECTORY config launch
   DESTINATION share/${PROJECT_NAME})
 
 ament_package()

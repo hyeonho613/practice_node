@@ -1,0 +1,5 @@
+<launch>
+    <node pkg="practice_node" exec="pub_node" name="pub_node" output="screen">
+        <param from="$(find-pkg-share practice_node)/config/pub_node.param.yaml"/>
+    </node>
+</launch>
