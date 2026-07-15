@@ -6,6 +6,7 @@ PubNode::PubNode() : Node("pub_node")
     publisher_ = this->create_publisher<std_msgs::msg::Float64>("my_topic", 10);
     timer_ = this->create_wall_timer(std::chrono::seconds(1),
         std::bind(&PubNode::timer_callback, this));
+    count_ = this->declare_parameter("count", 1.0);
 }
 
 void PubNode::timer_callback()
